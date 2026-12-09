@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ SPES: SParse Expert Synchronization
-### Pretraining A Large Language Model using Distributed GPUs: A Memory-Efficient Decentralized Paradigm
+### SPES: Memory-Efficient Decentralized Pretraining of Mixture-of-Experts Language Models
 
 **Jinrui Zhang**$^{1,2}$, **Chaodong Xiao**$^{1,2}$, **Aoqi Wu**$^{1,2}$, **Xindong Zhang**$^2$, **Lei Zhang**$^{1,2}$
 
