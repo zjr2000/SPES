@@ -41,7 +41,7 @@ Unlike conventional paradigms that demand high-bandwidth interconnects, SPES ena
 
 - [x] **Release Training Code**
 - [x] Release pretrained model checkpoints
-- [ ] Release training logs
+- [x] Release training logs
 
 ---
 
