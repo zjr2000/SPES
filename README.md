@@ -51,13 +51,13 @@ Pretrained checkpoints are available in the [SPES Hugging Face collection](https
 
 | Model | Description | Weights | Training Logs |
 | :--- | :--- | :--- | :--- |
-| `SPES-1B` | Merging ablation (w/ merging) | — | [Training log](spes_1b_baseline.txt) |
-| `SPES-1B` | Merging ablation (w/o merging) | — | [Training log](wo_merging_baseline.txt) |
+| `SPES-1B` | Merging ablation (w/ merging) | — | [Training log](log/spes_1b_baseline.txt) |
+| `SPES-1B` | Merging ablation (w/o merging) | — | [Training log](log/wo_merging_baseline.txt) |
 | `SPES-2B` | 2B model trained from scratch. | [🤗 Hugging Face](https://huggingface.co/zjr2000/SPES-2B) |  |
 | `SPES-7B` | 7B model trained from scratch. | [🤗 Hugging Face](https://huggingface.co/zjr2000/SPES-7B) |  |
 | `SPES-9B` | 9B model initialized from Qwen3-1.7B. | [🤗 Hugging Face](https://huggingface.co/zjr2000/SPES-9B) | [📈 Weights & Biases Log](https://wandb.ai/zjr2000/spes/reports/SPES-9B-Train-Log--VmlldzoxNjI0MzA2Ng?accessToken=ghf43wkxavw7qnoolb9kcaeji2y8yg2dunvzowdid7jn02set7c10e1vc0t1bzi9) |
 
-To reproduce **Figure A3** in the [paper](https://arxiv.org/abs/2602.11543), use the [training loss data (CSV)](late_training_loss.csv) for both runs and the [plotting code](plot_training_loss.py).
+To reproduce **Figure A3** in the [paper](https://arxiv.org/abs/2602.11543), use the [training loss data (CSV)](log/late_training_loss.csv) for both runs and the [plotting code](log/plot_training_loss.py).
 
 ---
 
