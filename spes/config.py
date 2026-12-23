@@ -1092,7 +1092,7 @@ class TrainConfig(BaseConfig):
     """
     Whether using SPES (mem-efficient training for MoE LLM)
     """
-    using_dilico: bool = False
+    using_diloco: bool = False
     """
     Whether to train full model during local training
     """

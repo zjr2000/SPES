@@ -1,12 +1,12 @@
-run_name: dilico_fedavg_adamw_moe_1b_slimpajama_100b_tokens_bsz256_4nodes
+run_name: Diloco_fedavg_adamw_moe_1b_slimpajama_100b_tokens_bsz256_4nodes
 seed: 6198
 dry_run: false
 no_pre_train_checkpoint: true
 
-# wandb:
-#   name: ${run_name}
-#   project: spes
-#   group: null
+wandb:
+  name: ${run_name}
+  project: spes
+  group: null
 
 model:
   d_model: 768
@@ -54,12 +54,12 @@ softmax_auxiliary_loss: true
 auxiliary_loss_multiplier: 1e-5
 fused_loss: true
 
-using_dilico: true
+using_diloco: true
 using_spes: true
 
 spes_config:
   num_peers: 4
-  peer_id: 1
+  peer_id: 0
   num_train_experts_per_node: 16
   sync_steps: 50
   # replace with your server address and port

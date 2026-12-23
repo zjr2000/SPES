@@ -168,10 +168,10 @@ def main(cfg: TrainConfig) -> None:
 
     olmo_model = OLMo(cfg.model)
 
-    if cfg.using_dilico:
-        log.info(f"using_dilico {cfg.using_dilico}, using_spes: {cfg.using_spes}")
+    if cfg.using_diloco:
+        log.info(f"using_diloco {cfg.using_diloco}, using_spes: {cfg.using_spes}")
 
-    if cfg.using_spes and not cfg.using_dilico:
+    if cfg.using_spes and not cfg.using_diloco:
         peer_id = cfg.spes_config.peer_id
         num_peers = cfg.spes_config.num_peers
         num_train_experts_per_node = cfg.spes_config.num_train_experts_per_node
